@@ -1,70 +1,109 @@
-# Getting Started with Create React App
+---
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 🪨📄✂️ Rock Paper Scissors Game
 
-## Available Scripts
+A simple and interactive **Rock–Paper–Scissors** game built using **React** and **Tailwind CSS**.
+This project focuses on clean UI, component-based architecture, and basic game logic — perfect for learning and open-source collaboration.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Live Preview
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+*(Coming soon)*
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* **React** – UI & component logic
+* **Tailwind CSS** – Styling & responsive design
+* **JavaScript (ES6+)** – Game logic
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## ✨ Features
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* 🎮 Classic Rock–Paper–Scissors gameplay
+* ⚛️ Component-based React structure
+* 🎨 Clean & responsive UI using Tailwind CSS
+* 🔄 Dynamic state management
+* 🌱 Beginner-friendly and open-source
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 📂 Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
+rock-paper-scissors-master/
+│
+├── src/
+│   ├── components/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+│
+├── public/
+├── package.json
+└── README.md
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🧠 What I’m Learning
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* React component design
+* State management & conditional rendering
+* UI design with Tailwind CSS
+* Building projects in public
+* Open-source collaboration
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🤝 Open Source Contribution
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+This project is **open for contributions** 🎉
 
-### Code Splitting
+You can help by:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* Improving UI/UX
+* Adding animations
+* Enhancing game logic
+* Making the game mobile-friendly
+* Adding score tracking or multiplayer mode
 
-### Analyzing the Bundle Size
+### How to Contribute
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1. Fork the repository
+2. Create a new branch
+3. Make your changes
+4. Submit a Pull Request
 
-### Making a Progressive Web App
+All contributions are welcome 🙌
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 📦 Installation & Setup
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+git clone https://github.com/VaibhavSain/rock-paper-scissors-master.git
+cd rock-paper-scissors-master
+npm install
+npm run dev
+```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 🔗 Repository Link
 
-### `npm run build` fails to minify
+👉 [https://github.com/VaibhavSain/rock-paper-scissors-master](https://github.com/VaibhavSain/rock-paper-scissors-master)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 👤 Author
+
+**Vaibhav Sain**
+Frontend Developer | Open Source Enthusiast
+
+If you like this project, don’t forget to ⭐ the repo!
+
+---
